@@ -1,0 +1,180 @@
+.task-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--color-panel);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.15s ease;
+}
+
+.task-card:hover {
+  border-color: var(--color-ink-faint);
+}
+
+.task-card-done {
+  opacity: 0.6;
+}
+
+.task-check {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid var(--color-border);
+  background: transparent;
+  color: var(--color-sage);
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.task-card-done .task-check {
+  border-color: var(--color-sage);
+  background: var(--color-sage-tint);
+}
+
+.task-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.task-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 17px;
+  color: var(--color-ink);
+  display: block;
+}
+
+.task-card-done .task-title {
+  text-decoration: line-through;
+  text-decoration-color: var(--color-ink-faint);
+}
+
+.task-title:hover {
+  text-decoration: underline;
+}
+
+.task-meta {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.task-notes {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--color-ink-soft);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chip {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 4px 9px;
+  border-radius: 999px;
+}
+
+.chip-outline {
+  border: 1px solid var(--color-border);
+  color: var(--color-ink-soft);
+}
+
+.chip-coral {
+  background: var(--color-coral-tint);
+  color: var(--color-coral);
+}
+
+.chip-slate {
+  background: var(--color-slate-tint);
+  color: var(--color-slate);
+}
+
+.chip-sage {
+  background: var(--color-sage-tint);
+  color: var(--color-sage);
+}
+
+/* Signature element: a due-date stamp, like a library card's return-by stamp */
+.due-stamp {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 60px;
+  border: 1.5px dashed currentColor;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  transform: rotate(-2.5deg);
+  color: var(--color-slate);
+  background: var(--color-slate-tint);
+}
+
+.due-stamp-date {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.due-stamp-label {
+  font-size: 9.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-top: 2px;
+}
+
+.due-stamp-soon {
+  color: var(--color-brass);
+  background: var(--color-brass-tint);
+}
+
+.due-stamp-overdue {
+  color: var(--color-coral);
+  background: var(--color-coral-tint);
+  transform: rotate(2.5deg);
+}
+
+.due-stamp-done {
+  color: var(--color-sage);
+  background: var(--color-sage-tint);
+  border-style: solid;
+}
+
+.task-delete {
+  flex: none;
+  border: none;
+  background: transparent;
+  color: var(--color-ink-faint);
+  font-size: 20px;
+  line-height: 1;
+  padding: 4px 6px;
+  border-radius: var(--radius-sm);
+}
+
+.task-delete:hover {
+  color: var(--color-coral);
+  background: var(--color-coral-tint);
+}
+
+@media (max-width: 560px) {
+  .task-card {
+    flex-wrap: wrap;
+  }
+
+  .due-stamp {
+    order: 3;
+    margin-left: 42px;
+  }
+}

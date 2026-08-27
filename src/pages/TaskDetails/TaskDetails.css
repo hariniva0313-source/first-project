@@ -1,0 +1,101 @@
+.back-link {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+  margin-bottom: 18px;
+}
+
+.back-link:hover {
+  color: var(--color-ink);
+}
+
+.detail-card {
+  background: var(--color-panel);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  max-width: 640px;
+  box-shadow: var(--shadow-card);
+}
+
+.detail-stamp {
+  display: inline-flex;
+  flex-direction: column;
+  border: 1.5px dashed currentColor;
+  border-radius: var(--radius-sm);
+  padding: 10px 16px;
+  font-family: var(--font-mono);
+  color: var(--color-slate);
+  background: var(--color-slate-tint);
+  transform: rotate(-1.5deg);
+  margin-bottom: 20px;
+}
+
+.detail-stamp-date {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.detail-stamp-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-top: 2px;
+}
+
+.detail-stamp-soon {
+  color: var(--color-brass);
+  background: var(--color-brass-tint);
+}
+
+.detail-stamp-overdue {
+  color: var(--color-coral);
+  background: var(--color-coral-tint);
+}
+
+.detail-stamp-done {
+  color: var(--color-sage);
+  background: var(--color-sage-tint);
+  border-style: solid;
+}
+
+.detail-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.detail-meta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.detail-notes {
+  background: var(--color-panel-tint);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  margin-bottom: 24px;
+}
+
+.detail-notes h3 {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-ink-soft);
+  margin-bottom: 8px;
+}
+
+.detail-notes p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-ink);
+}
+
+.detail-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
